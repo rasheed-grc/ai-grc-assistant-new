@@ -28,7 +28,7 @@ Rasheed builds that foundation **in the open**: machine-readable regulatory fram
 
 | المكوّن / Component | المسار / Path | الحالة / Status |
 |---|---|---|
-| NCA ECC v2.0 — machine-readable definition | `frameworks/nca-ecc/` | 🟡 Schema + 2 sample controls · [#88](https://github.com/rasheed-grc/ai-grc-assistant-new/issues/88), [#89](https://github.com/rasheed-grc/ai-grc-assistant-new/issues/89) |
+| NCA ECC v2.0 — machine-readable definition | `frameworks/nca-ecc/` | 🟡 2 sample controls · [#88](https://github.com/rasheed-grc/ai-grc-assistant-new/issues/88), [#89](https://github.com/rasheed-grc/ai-grc-assistant-new/issues/89) |
 | ISO/IEC 27001:2022 — machine-readable definition | `frameworks/iso-27001/` | 🟡 2 sample controls |
 | ISO 27001 → NCA ECC control mapping | `frameworks/mappings/` | 🟡 2 sample mappings · [#92](https://github.com/rasheed-grc/ai-grc-assistant-new/issues/92) |
 | Saudi regulatory sources registry (NCA, SAMA, SDAIA, CMA, ZATCA, MHRSD) | `regulatory-sources/sa/` | ✅ Available |
